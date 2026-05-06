@@ -2,7 +2,7 @@
 
 Last updated: 2026-05-06
 
-This Privacy Policy explains how **Viralo** ("we", "our", "us") collects, uses, and protects data when users interact with our application.
+This Privacy Policy explains how **Trend AI** ("we", "our", "us") collects, uses, and protects data when users interact with our application.
 
 ## 1. What data we collect
 
@@ -60,4 +60,4 @@ We may update this policy from time to time. Updated versions will be posted on 
 
 For privacy questions or deletion requests:
 
-- Email: `support@your-domain.com`
+- Email: `ai6971733@gmail.com`

@@ -2,7 +2,7 @@
 
 Last updated: 2026-05-06
 
-These Terms of Use govern your access to and use of **Viralo**.
+These Terms of Use govern your access to and use of **Trend AI**.
 
 By using the service, you agree to these Terms.
 
@@ -53,4 +53,4 @@ We may update these Terms. Continued use after updates means acceptance of revis
 
 Questions about these Terms:
 
-- Email: `support@your-domain.com`
+- Email: `ai6971733@gmail.com`

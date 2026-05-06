@@ -2,7 +2,7 @@
 
 If you want us to delete your data, send an email to:
 
-- `support@your-domain.com`
+- `ai6971733@gmail.com`
 
 Use subject:
 

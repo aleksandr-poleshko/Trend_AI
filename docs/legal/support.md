@@ -4,7 +4,7 @@ Need help with Viralo?
 
 ## Contact
 
-- Email: `support@your-domain.com`
+- Email: `ai6971733@gmail.com`
 
 ## Response time
 
